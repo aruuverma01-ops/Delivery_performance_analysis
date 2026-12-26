@@ -1,0 +1,20 @@
+# City-wise Delivery Performance Analysis
+
+## Analysis Criteria
+Only cities with at least 100 delivered orders were included in the top 10 ranking.
+
+## Key Findings
+
+1. Maceio recorded the highest late delivery rate at 29.66%.
+2. Sao Goncalo recorded a late delivery rate of 24.94%.
+3. Cabo Frio recorded a late delivery rate of 23.89%.
+4. Sao Luis recorded a late delivery rate of 22.39%.
+5. Teresina recorded a late delivery rate of 22.14%.
+
+## Important Observation
+
+Maceio had an average delivery time of 25.70 days, compared with the overall average of 12.56 days.
+
+## Business Recommendation
+
+Investigate delivery operations in high-delay cities. Further analysis by product category and seller may help identify additional patterns.

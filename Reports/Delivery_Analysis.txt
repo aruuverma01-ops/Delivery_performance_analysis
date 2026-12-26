@@ -1,0 +1,20 @@
+# Delivery Performance Analysis
+
+## Overall Results
+
+- Total Delivered Orders: 96,478
+- Orders Included in Analysis: 96,470
+- Orders Excluded Due to Missing Dates: 8
+- Average Delivery Time: 12.56 Days
+
+## Delivery Performance
+
+- On Time / Early Orders: 88,644
+- Late Orders: 7,826
+- On Time / Early Rate: 91.89%
+- Late Delivery Rate: 8.11%
+- Average Delay Among Late Orders: 9.55 Days
+
+## Business Insight
+
+Approximately 8.11% of analysed orders were delivered after their estimated delivery dates. These late deliveries require further investigation to identify trends by month, customer location and product category.

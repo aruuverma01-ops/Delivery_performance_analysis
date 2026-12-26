@@ -1,0 +1,10 @@
+# Monthly Delivery Performance – Business Insights
+
+1. March 2018 recorded the highest late delivery rate at 21.36%.
+2. February 2018 had a late delivery rate of 15.99%.
+3. November 2017 recorded a late delivery rate of 14.31%.
+4. June 2018 showed strong delivery performance, with only 1.36% late deliveries across 6,096 orders.
+5. Months with very low order volumes should not be interpreted using percentages alone.
+
+## Recommendation
+Investigate the reasons behind increased delivery delays during November 2017 and February–March 2018. Compare delivery performance across customer locations and product categories to identify possible patterns.

@@ -1,0 +1,28 @@
+# Initial Data Analysis – Delivery Performance Dashboard
+
+## Dataset Overview
+- Total Orders: 99,441
+- Successfully Delivered Orders: 96,478
+- Delivery Status: 97.02%
+
+## Order Status Findings
+- Shipped: 1,107
+- Cancelled: 625
+- Unavailable: 609
+- Invoiced: 314
+- Processing: 301
+- Created: 5
+- Approved: 2
+
+## Missing Value Findings
+- 160 missing order approval timestamps.
+- 1,783 missing carrier delivery timestamps.
+- 2,965 missing customer delivery timestamps.
+- 145,903 missing cells in Reviews dataset.
+- 2,448 missing cells in Products dataset.
+
+## Important Observation
+Eight orders marked as delivered have missing customer delivery dates. These records require investigation before delivery-time calculations.
+
+## Next Analysis
+Calculate actual delivery time and compare it with estimated delivery dates to identify on-time and delayed deliveries.

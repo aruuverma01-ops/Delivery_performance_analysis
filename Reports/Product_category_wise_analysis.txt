@@ -1,0 +1,17 @@
+# Product Category-wise Delivery Analysis
+
+## Key Findings
+
+1. Audio recorded the highest late delivery rate at 12.93%.
+2. Fashion Underwear & Beach recorded a late delivery rate of 12.82%.
+3. Office Furniture had the highest average delivery time among the listed categories at 20.64 days.
+4. Baby category had 2,809 orders and 258 late orders.
+5. Electronics had 2,517 orders and 247 late orders.
+
+## Business Recommendations
+
+- Investigate delivery delays in Audio and Fashion Underwear & Beach.
+- Review logistics and handling processes for Office Furniture.
+- Monitor high-volume categories such as Baby and Electronics.
+
+Note: Categories with multiple products in an order are counted once per order-category combination.
